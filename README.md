@@ -1,0 +1,2 @@
+# BrosSMP
+Server assets
