@@ -4,3 +4,4 @@ function animation(){
   i=(i+1)%360;
   requestAnimationFrame(animation);
 }
+animation();
