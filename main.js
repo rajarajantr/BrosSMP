@@ -1,4 +1,4 @@
-let i=120;
+let i=121;
 function animation(){
   document.body.style.background=`linear-gradient(${i}deg in oklch, #00cccc, #cc00cc)`;
   i=(i+1)%360;
