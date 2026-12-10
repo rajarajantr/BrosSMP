@@ -1,8 +1,7 @@
-html{
+body, html{
    min-height: 100%;
 }
 body {
-    min-height: 100%;
     padding-top: 1%;
     padding-left: 3%;
     padding-right: 3%;
